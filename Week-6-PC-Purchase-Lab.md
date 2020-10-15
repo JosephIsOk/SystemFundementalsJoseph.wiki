@@ -9,4 +9,4 @@
 | Asus GeForce GTX 1050 Ti 4 GB Phoenix Video Card  | 1  | $119.99         | Rationale     |
 | Rosewill RANGER-M MicroATX Mini Tower Case  | 1  | $39.99         | Rationale     |
 | Corsair RM (2019) 750 W 80+ Gold Certified Fully Modular ATX Power Supply  | 1  | $124.99         | Rationale     |
-| Total Cost      |                       |                   |                      |   
+| Total Cost      | 10                      | $993.89                  |                      |   
