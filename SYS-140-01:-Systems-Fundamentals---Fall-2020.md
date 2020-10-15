@@ -1,5 +1,5 @@
 ## Week 6
-Lab #5: PC Purchase 
+*[Week 6 PC Purchase Lab](https://github.com/JosephIsOk/SystemFundementalsJoseph/wiki/Week-6-PC-Purchase-Lab)
 
 ## Week Notes
 *
