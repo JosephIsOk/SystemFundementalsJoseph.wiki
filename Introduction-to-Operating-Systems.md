@@ -42,9 +42,13 @@ File extensions indicate the file format or file type. One way to identify a fil
 Examples:
 
 File Extension - File Extension Meaning
+
 .apk           - Android package file
+
 .exe           - Executable file
+
 .jar           - Java archive file
+
 .mp3           - MP3 audio file
 ## Control Panels
 
