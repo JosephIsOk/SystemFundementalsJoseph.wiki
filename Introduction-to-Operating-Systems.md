@@ -58,4 +58,4 @@ A Windows Registry stores much of the information and settings for software prog
 A user profile contains specific configuration settings such as which applications the user can access, desktop settings, and each user’s network configuration. The profile is different for each person who has an account on the computer. The registry loads into RAM (memory) during the boot process. When in memory, the registry is updated continuously by changes made to software, hardware, and user preferences.
 A registry is divided into sub trees (also known as branches or hives). They contain values related to hardware and software settings.
 
-![image](https://github.com/JosephIsOk/SystemFundementalsJoseph/issues/1#issue-729147260)
+https://github.com/JosephIsOk/SystemFundementalsJoseph/issues/1#issue-729147260
