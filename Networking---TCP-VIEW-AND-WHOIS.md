@@ -44,16 +44,28 @@ Open cmd.exe as an administrator and run whois64 champlain.edu.
 
 SUBMISSION: Find the following in your Champlain whois query:
 
-Name of Administrative Contact:
+Name of Administrative Contact: Chris North
 
-Email of Administrative Contact:
+Email of Administrative Contact: cnorth@champlain.edu
 
-Name of Technical Contact:
+Name of Technical Contact: buttles@champlain.edu
 
-Phone number of Technical Contact:
+Phone number of Technical Contact: +1 (802)860-2710
 
-Primary Name Server:
+Primary Name Server: NS.CHAMPLAIN.EDU
 
-When the Domain Name expires:
+When the Domain Name expires: 31-JUL-2021
 
 SUBMISSION: Run whois on a site you frequently use. Submit the same information as above.
+
+Name of Administrative Contact: Registration Private
+
+Email of Administrative Contact: hypixel.net@domainsbyproxy.com
+
+Name of Technical Contact: Registration Private
+
+Phone number of Technical Contact: +1 (480) 624-2599
+
+Primary Name Server: EDNA.NS.CLOUDFLARE.COM
+
+When the Domain Name expires: Not stated.
