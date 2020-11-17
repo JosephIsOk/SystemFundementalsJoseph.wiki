@@ -209,3 +209,37 @@ The following list includes general wireless networking tips designed to steer a
     > If a wireless printer is to be shared across the network, ensure the printer attaches to the company protected wireless network and not the open (guest) wireless network unless you want customers to use the printer.
 
     > A program from the wireless NIC manufacturer can be installed and used instead of using Windows to control the wireless NIC. If the customer wants to use Windows instead of the software provided, access a command prompt with elevated privileges. At the prompt, type netsh wlan show settings. From the output, determine whether the Windows automatic wireless configuration is disabled. You may have to disable the wireless NIC and uninstall the vendor software to use Windows to control the NIC.
+
+## Guiding Questions
+
+* Why would you boot into Safe Mode to run an antivirus scan?
+
+Malware is less likely to be active when running in safe mode.
+
+* Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?
+
+It's a bad idea to run a restart after a suspected infection. You typically should disconnect from the internet.
+
+* What is the native antivirus tool for Windows?  How does it compare to other antivirus products?
+
+Microsoft Defender Antivirus. It gives the comprehensive, ongoing, and real-time protection you expect against software threats like viruses, malware, and spyware across email, apps, the cloud, and the web.
+
+* What governs who you should contact in case of malware infection in an organization?
+
+You should contact the appropriate personnel as dictated in the security policy.
+
+* Based on what you've learned about information literacy, what are some problems and benefits of sites that curate a blacklist of 'malicious' hosts?
+
+Protects the company from potential attacks (which can ultimately cause user data to be leaked by hackers).
+
+* HTTP is a cleartext protocol by default.  If you browse to a site such as http://192.168.4.243 over Wifi, from which devices is the communication encrypted (not sent in clear text) if using WPA2?
+
+The router.
+
+* What are three security features you could implement for Wifi security? Explain each one in your own words.
+
+1: You could get antivirus on every operating system within the company. Helps users protect personal data.
+
+2: Have a password policy (change the password after a certain amount of time, the number and types of characters required, and processes for forgotten passwords, such as whether the new password can be given by phone or by email only).
+
+3: Having an acceptable use policy where the company determines who's allowed to have access and for how long.
