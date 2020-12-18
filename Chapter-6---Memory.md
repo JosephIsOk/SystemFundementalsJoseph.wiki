@@ -64,5 +64,65 @@ Adding memory is common when improving ones computer performance. The amount of 
 
 Older operating systems require less RAM as opposed to newer OS.
 
+## Installing Memory Overview
 
+* Make sure that the part is compatible with the motherboard. 
+
+* Make sure it's alligned correctly
+
+* Determine how much memory is needed
+
+* Determine the capacity of each chip that goes into each bank.
+
+### Removing Memory
+
+There should be tabs on the side of the memory stick. Push down on it but not too much. You should be able to simply take it out once it's "unlocked".
+
+## Adding more Cache/Ram
+
+Motherboard determines whether or not more cache can be installed. If your computer takes awhile to open things/load certain softwares, adding more RAM can quicken the process it takes.
+
+## Windows Disk Caching
+
+* Virtual Memory
+
+Virtual memory allows the operating system to run larger applications and manage multiple applications that are loaded simultaneously.
+
+* Paging File
+
+A Page File is a block of hard drive space that applications use like RAM. 
+
+## Monitoring Memory Usage in Windows
+
+You can monitor the memory usage on a windows by searching and opening up task manager. From there, it'll show you which application seems to be using the most memory on your computer. If your memory surpasses 100%, chances are that opening up applications and loading things will slow down significantly.
+
+## Older Applications in Windows
+
+Some dated applications do not operate in the newer Windows versions because these programs frequently make direct calls to hardware, which Windows 7, 8, and 10 do not allow. These programs might also require that you change the color depth and resolution settings through the Display Control Panel.
+
+## Troubleshooting Memory Problems
+
+When troubleshooting memory related problems, some things that you should do (regardless of the OS), check the amount of available memory and free hard drive space. Try to close all applications, reboot the computer, and open only the application that was running when the out of memory error occurred because some applications do not release the memory space they hold.
+
+* Add more RAM.
+
+* If you just installed new memory and an error appears, this is normal. Enter Setup because the system BIOS/UEFI knows something has changed. (?)
+
+* Make sure that the RAM is properly connected to the motherboard.
+
+Windows has a tool known as "Windows Diagnostic Tool" which can help troubleshooting the issues you might be occuring.
+
+## Flash Memory
+
+Data is stored on a PC as a series of 1's and 0's. Lots of 1's and 0's, literally billions on a common flash drive. 1 gigabyte is about 8 billion bits (a bit is a 1 or 0).
+
+1's and 0's are stored on the flash drive by opening or closing "gates". A signal can be used to open or close the gate to "write" the data onto the drive. When reading, a current is passed through, and it knows which gates are opened or closed by whether the current can get through the circuit or not. It translates these open and closed gates into 1's and 0's, and when put together, you have a complete file.
+
+There is a gate for each bit (a 1 or 0) stored. They are very small, and there are millions to billions of them in a chip. Multiple chips are used to make higher capacity storage. Making single chips with as many gates, without defects, is hard to do. Many small ones is much easier. (Credit to reddit user "MyNameIsRay" as I found this explanation really helpful when understanding what Flash Memory is).
+
+* USB Flash Drives
+
+So far allow up to 256gb of storage (however this is most likely going to change in the future).
+
+Being knowledgable about Memory is important as not only is it one of the most important components of a computer, it also tends to be a common upgrade making it really important when it comes to checking compatibility.
 
